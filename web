@@ -1,0 +1,85 @@
+import Header from "../components/Header";
+import Footer from "../components/Footer";
+import { Mail, Phone, MapPin, Linkedin, Twitter, Youtube } from "lucide-react";
+
+export default function Contact() {
+  return (
+    <>
+      <Header />
+
+      {/* Hero Section */}
+      <section className="text-center py-20 bg-gradient-to-r from-blue-100 to-blue-50">
+        <h1 className="text-5xl font-bold mb-4">Contact Us</h1>
+        <p className="text-lg text-gray-600">Reach Out and Let’s Start a Conversation</p>
+      </section>
+
+      {/* Main Contact Section */}
+      <section className="max-w-6xl mx-auto py-16 px-6 grid md:grid-cols-2 gap-12">
+        
+        {/* Left Side - Contact Info */}
+        <div>
+          <h2 className="text-3xl font-semibold mb-6">Get in Touch</h2>
+          <p className="text-gray-600 mb-6">
+            We'd love to hear from you. Whether you have a question about services,
+            pricing, or anything else, our team is ready to answer all your questions.
+          </p>
+
+          <div className="space-y-4">
+            <p className="flex items-center gap-3">
+              <MapPin className="w-6 h-6 text-blue-600" />
+              No. 4-28/36/1, Kandi, Saraswati Temple Kandi,<br />
+              Sangareddy, Medak 502285, Telangana
+            </p>
+            <p className="flex items-center gap-3">
+              <Phone className="w-6 h-6 text-blue-600" /> +91 8296348166
+            </p>
+            <p className="flex items-center gap-3">
+              <Mail className="w-6 h-6 text-blue-600" /> info@vishvena.com, team@vishvena.com
+            </p>
+          </div>
+
+          {/* Social Media */}
+          <div className="flex gap-4 mt-8">
+            <a href="#" className="text-gray-600 hover:text-blue-600"><Linkedin /></a>
+            <a href="#" className="text-gray-600 hover:text-blue-600"><Twitter /></a>
+            <a href="#" className="text-gray-600 hover:text-red-600"><Youtube /></a>
+          </div>
+        </div>
+
+        {/* Right Side - Contact Form */}
+        <div className="bg-white shadow-lg rounded-xl p-8">
+          <h2 className="text-2xl font-semibold mb-6">Send us a Message</h2>
+          <form className="space-y-4">
+            <div>
+              <label className="block text-sm mb-1">Your Name</label>
+              <input type="text" placeholder="John Doe" className="w-full border p-3 rounded focus:ring-2 focus:ring-blue-400"/>
+            </div>
+            <div>
+              <label className="block text-sm mb-1">Your Email</label>
+              <input type="email" placeholder="you@example.com" className="w-full border p-3 rounded focus:ring-2 focus:ring-blue-400"/>
+            </div>
+            <div>
+              <label className="block text-sm mb-1">Message</label>
+              <textarea placeholder="Write your message..." className="w-full border p-3 rounded focus:ring-2 focus:ring-blue-400 h-32"></textarea>
+            </div>
+            <button type="button" className="w-full bg-blue-600 text-white py-3 rounded hover:bg-blue-700 transition">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </section>
+
+      {/* Google Map */}
+      <section className="w-full h-80">
+        <iframe
+          className="w-full h-full"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3804.432879!2d78.123456!3d17.654321!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sVishvena!5e0!3m2!1sen!2sin!4v1700000000000"
+          allowFullScreen=""
+          loading="lazy"
+        ></iframe>
+      </section>
+
+      <Footer />
+    </>
+  );
+}
